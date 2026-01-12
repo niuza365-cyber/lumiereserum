@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIERE Skin Co. | Advanced Serum Collection</title>
+    <style>
+        /* CSS Reset and Basic Styles */
+        body {
+            font-family: 'Georgia', serif; /* 高级感字体 */
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #F8F8F8; /* 柔和的背景 */
+            line-height: 1.6;
+        }
+
+        /* 标题和导航栏 */
+        .header {
+            background-color: #FFFFFF;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #EBEBEB;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif; /* 假设引入了一个更优雅的字体 */
+            font-size: 28px;
+            font-weight: 700;
+            color: #000;
+            letter-spacing: 2px;
+        }
+
+        .nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #555;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        .nav a:hover {
+            color: #A0522D; /* 泥土棕色，增加高级感 */
+        }
+
+        /* 英雄横幅/模特展示区 */
+        .hero {
+            position: relative;
+            height: 80vh; /* 确保模特图有足够的空间 */
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: left;
+            padding-left: 5%;
+        }
+
+        .hero-img {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 55%; /* 模特图片占据右侧 */
+            height: 100%;
+            background-image: url('images/model-placeholder.jpg'); /* 替换为您的欧美模特图 */
+            background-size: cover;
+            background-position: center top;
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 40%;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 5px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #A0522D;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #A0522D;
+            color: #FFF;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #8B4513;
+        }
+
+        /* 产品卡片网格 */
+        .product-section {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .product-section h2 {
+            font-size: 36px;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* 响应式网格 */
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: #FFF;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            border-radius: 5px;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-card img {
+            width: 100%;
+            max-width: 300px; /* 限制图片大小 */
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .product-card h4 {
+            font-size: 18px;
+            margin: 10px 0;
+            color: #A0522D;
+        }
+
+        .product-card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* 页脚 */
+        .footer {
+            background-color: #222;
+            color: #CCC;
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        .footer a {
+            color: #FFF;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">LUMIERE</div>
+        <nav class="nav">
+            <a href="#collection">Collection</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Secret to Light-Emitting Skin</h1>
+            <p>Experience the luxurious blend of nature and science. Our advanced serums deliver unparalleled radiance and firmness.</p>
+            <a href="#collection" class="btn">Shop The Collection</a>
+        </div>
+        <div class="hero-img">
+            </div>
+    </section>
+
+    <section id="collection" class="product-section">
+        <h2>The Serum Collection</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="images/products/serum-pink-orange.jpg" alt="Water Light Rejuvenating Essence">
+                <h4>Water Light Rejuvenating Essence</h4>
+                <p>Infuses skin with essential hydration for a luminous, glass-like finish.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/serum-blue.jpg" alt="Water Light Blue Copper Peptide Essence">
+                <h4>Blue Copper Peptide Serum</h4>
+                <p>Targets fine lines and supports collagen production for renewed elasticity.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/serum-salmon.jpg" alt="Luxury Salmon Water Light Liquid">
+                <h4>Luxury Salmon Water Light</h4>
+                <p>A potent blend to visibly smooth texture and restore youthful bounce.</p>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/products/serum-brown-orange.jpg" alt="Moisturizing Beautiful Skin Essence">
+                <h4>Moisturizing Beautiful Skin Essence</h4>
+                <p>Deeply hydrates and locks in moisture for lasting comfort and radiance.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/serum-brown.jpg" alt="Luxury Small Brown Bottle Water Light Liquid">
+                <h4>Luxury Brown Bottle Serum</h4>
+                <p>Nourishing complex to strengthen the skin barrier and fight daily stressors.</p>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/products/serum-anti-aging.jpg" alt="Luxury Anti Aging Water Light Liquid">
+                <h4>Luxury Anti-Aging Serum</h4>
+                <p>Advanced formula designed to minimize the look of wrinkles and improve firmness.</p>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/products/scalp-care.jpg" alt="Scalp Empowering Freeze-Dried Powder and Essence">
+                <h4>Scalp Energizing Kit</h4>
+                <p>Revolutionary treatment for scalp rejuvenation, promoting healthy hair growth.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="images/products/serum-grey.jpg" alt="Luxury Collagen Water Light Liquid">
+                <h4>Luxury Collagen Water Light</h4>
+                <p>Boosts skin's natural collagen for plumper, more youthful contours.</p>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/products/serum-peptide.jpg" alt="Multi-Peptide Carnitine Essence">
+                <h4>Multi-Peptide Carnitine Essence</h4>
+                <p>Rich in peptides to refine skin texture and enhance clarity.</p>
+            </div>
+
+            </div>
+    </section>
+
+    <section id="contact" class="product-section" style="background-color: #F0F0F0;">
+        <h2>Global Inquiries & Contact</h2>
+        <div style="max-width: 600px; margin: 0 auto;">
+            <p>For wholesale, distribution, and partnership opportunities, please contact our global team.</p>
+            <p style="font-size: 16px; font-weight: bold;">
+                WhatsApp: <a href="https://wa.me/008613821806923" target="_blank">008613821806923</a>
+            </p>
+            <p style="font-size: 16px; font-weight: bold;">
+                Email: <a href="mailto:eiralumiereskin@gmail.com">eiralumiereskin@gmail.com</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 LUMIERE Skin Co. All Rights Reserved.</p>
+        <p>Advanced Skincare Solutions | Designed for Professional Use</p>
+    </footer>
+
+</body>
+</html>
